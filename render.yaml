@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: stock-manager
+    env: php
+    buildCommand: ""
+    startCommand: ""
